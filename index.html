@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi‑page landing · Flex + Grid + animations</title>
+    <!-- single CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts (bonus) & Font Awesome for clean icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- FLEXBOX NAVIGATION (same on all pages) -->
+    <header class="header">
+        <div class="container header-flex">
+            <div class="logo">◈ PORTFOLIO</div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION (keyframe animation) -->
+        <section class="hero" id="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title fade-in-up">Crafting digital <span>experiences</span></h1>
+                <p class="hero-subtitle fade-in-up delay-1">Flexbox, Grid & smooth animations — all responsive.</p>
+                <a href="#profile" class="btn hero-btn fade-in-up delay-2">Explore work <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <!-- PROFILE / ABOUT SECTION (uses flexbox + personal) -->
+        <section id="profile" class="profile-section">
+            <div class="container">
+                <h2 class="section-title">👤 personal profile</h2>
+                <div class="profile-flex">
+                    <div class="profile-img">
+                        <img src="https://picsum.photos/id/100/400/400" alt="profile placeholder" class="profile-photo">
+                    </div>
+                    <div class="profile-bio">
+                        <h3>Alex Morgan <span class="badge">designer & developer</span></h3>
+                        <p class="bio-text">Hi, I'm Alex — I craft clean interfaces using <strong>CSS selectors</strong> (element, class, id, attribute, pseudo-class). This page uses <code>:hover</code>, <code>:focus</code>, <code>input[type]</code>, <code>#id</code>, and more. I believe in subtle motion and semantic structure.</p>
+                        <p class="bio-text">With 6+ years of experience, I specialise in responsive layouts that feel alive. This project showcases a multi‑page website with a single stylesheet.</p>
+                        <div class="profile-meta">
+                            <span><i class="fas fa-map-pin"></i> NYC / remote</span>
+                            <span><i class="fas fa-award"></i> 4× certified</span>
+                        </div>
+                        <!-- attribute selector example (input) is in contact page, but also a dummy input here? we use pseudo-class link -->
+                        <a href="about.html" class="btn btn-outline">full profile →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES / CARD SECTION (flexbox based) -->
+        <section class="cards-section">
+            <div class="container">
+                <h2 class="section-title">⚙️ services (flex cards)</h2>
+                <div class="cards-flex">
+                    <div class="card">
+                        <i class="fas fa-code card-icon"></i>
+                        <h4>Web development</h4>
+                        <p>Semantic HTML5, CSS3, flex/grid, and animations without JS.</p>
+                        <a href="#" class="card-link">learn more →</a>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-paint-brush card-icon"></i>
+                        <h4>UI design</h4>
+                        <p>Modern, minimal interfaces with careful micro‑interactions.</p>
+                        <a href="#" class="card-link">learn more →</a>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-mobile-alt card-icon"></i>
+                        <h4>responsive strategy</h4>
+                        <p>Mobile first, tested on all breakpoints (576, 768, 992, 1200).</p>
+                        <a href="#" class="card-link">learn more →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY PREVIEW (CSS GRID) – also links to full gallery -->
+        <section class="gallery-preview">
+            <div class="container">
+                <h2 class="section-title">📸 grid gallery preview</h2>
+                <div class="grid-gallery preview-grid">
+                    <div class="grid-item"><img src="https://picsum.photos/id/1015/400/300" alt="mountain"></div>
+                    <div class="grid-item"><img src="https://picsum.photos/id/1018/400/300" alt="valley"></div>
+                    <div class="grid-item"><img src="https://picsum.photos/id/1043/400/300" alt="sea"></div>
+                    <div class="grid-item"><img src="https://picsum.photos/id/1/400/300" alt "laptop"></div>
+                    <div class="grid-item"><img src="https://picsum.photos/id/1025/400/300" alt "pug"></div>
+                    <div class="grid-item"><img src="https://picsum.photos/id/106/400/300" alt "flower"></div>
+                </div>
+                <div class="center-btn">
+                    <a href="gallery.html" class="btn btn-outline">view full gallery →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK CONTACT section (no form, just CTA) -->
+        <section class="contact-cta">
+            <div class="container">
+                <h2>Let’s work together</h2>
+                <p>I’m available for freelance or full‑time opportunities.</p>
+                <a href="contact.html" class="btn">contact me <i class="fas fa-envelope"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER (same across pages) -->
+    <footer class="footer" id="main-footer">
+        <div class="container footer-flex">
+            <p class="copyright">© 2025 — built with HTML & CSS (single stylesheet)</p>
+            <div class="social-links">
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

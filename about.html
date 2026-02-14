@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About · Profile & bio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-flex">
+            <div class="logo">◈ PORTFOLIO</div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- small hero with slide animation -->
+        <section class="page-hero">
+            <div class="container">
+                <h2 class="page-title slide-in-left">about me</h2>
+            </div>
+        </section>
+
+        <!-- detailed profile using flex (personal section) -->
+        <section class="about-detailed">
+            <div class="container">
+                <div class="profile-flex detailed">
+                    <div class="profile-img large">
+                        <img src="https://picsum.photos/id/102/500/600" alt="alex portrait">
+                    </div>
+                    <div class="profile-bio">
+                        <h3>Alex Morgan <span class="badge">he/him</span></h3>
+                        <p class="lead">Front‑end architect & creative coder.</p>
+                        <p>I started as a graphic designer and fell in love with the web. Now I help startups and agencies build consistent, accessible interfaces. I believe in the power of <strong>CSS selectors</strong> — this very page uses element (p, h3), class (.badge), id (none here but present in footer), attribute selectors (see contact page), and pseudo-classes like <code>:nth-child</code> in the gallery.</p>
+                        <p>Outside of coding, I’m a coffee geek and open‑source contributor.</p>
+                        <div class="skill-bars">
+                            <p>HTML / CSS <span>90%</span></p>
+                            <div class="bar"><div class="fill" style="width:90%"></div></div>
+                            <p>JavaScript <span>65%</span></p>
+                            <div class="bar"><div class="fill" style="width:65%"></div></div>
+                            <p>UI design <span>80%</span></p>
+                            <div class="bar"><div class="fill" style="width:80%"></div></div>
+                        </div>
+                        <a href="contact.html" class="btn">hire me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- extra: fun fact using pseudo-element -->
+        <section class="extra-fact">
+            <div class="container">
+                <p class="fact">⚡ I've built this entire site with one CSS file and zero JavaScript.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="main-footer">
+        <div class="container footer-flex">
+            <p class="copyright">© 2025 — built with HTML & CSS (single stylesheet)</p>
+            <div class="social-links">
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

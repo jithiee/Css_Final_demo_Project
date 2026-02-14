@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services · card flexbox</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-flex">
+            <div class="logo">◈ PORTFOLIO</div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h2 class="page-title fade-in-up">services & offers</h2>
+            </div>
+        </section>
+
+        <!-- full card section using flexbox (responsive) -->
+        <section class="cards-section full">
+            <div class="container">
+                <div class="cards-flex">
+                    <div class="card">
+                        <i class="fas fa-laptop-code card-icon"></i>
+                        <h4>Frontend development</h4>
+                        <p>Pixel‑perfect, responsive, and animated. I use BEM and modern CSS.</p>
+                        <a href="#" class="card-link">from $899 →</a>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-pencil-ruler card-icon"></i>
+                        <h4>UX consulting</h4>
+                        <p>Wireframes, prototypes, and user flows. Let’s validate your idea.</p>
+                        <a href="#" class="card-link">learn more →</a>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-search card-icon"></i>
+                        <h4>SEO & performance</h4>
+                        <p>Lighthouse audits, image optimisation, and semantic structure.</p>
+                        <a href="#" class="card-link">learn more →</a>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-palette card-icon"></i>
+                        <h4>Design systems</h4>
+                        <p>Consistent components, style guides, and documentation.</p>
+                        <a href="#" class="card-link">learn more →</a>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-code-branch card-icon"></i>
+                        <h4>code reviews</h4>
+                        <p>Clean up your CSS, improve accessibility, and refactor.</p>
+                        <a href="#" class="card-link">learn more →</a>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-mobile-alt card-icon"></i>
+                        <h4>mobile first</h4>
+                        <p>From 320px to 4K — your site will look sharp everywhere.</p>
+                        <a href="#" class="card-link">learn more →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- note about attribute selector (will be in contact) but also show here? -->
+    </main>
+
+    <footer class="footer" id="main-footer">
+        <div class="container footer-flex">
+            <p class="copyright">© 2025 — built with HTML & CSS (single stylesheet)</p>
+            <div class="social-links">
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
